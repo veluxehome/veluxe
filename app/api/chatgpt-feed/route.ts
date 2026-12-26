@@ -13,7 +13,7 @@ const CATEGORY_MAP: Record<string, string> = {
 };
 
 export async function GET() {
-  const baseUrl = 'https://veluxe.com.tr';
+  const baseUrl = 'https://www.veluxe.com.tr';
   const brand = 'Veluxe Home';
   const currency = 'TRY';
   const targetCountries = ['TR'];
